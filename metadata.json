@@ -1,0 +1,8 @@
+{
+  "name": "LAS Call Center CMS",
+  "description": "A modern, AI-assisted workspace for the Sindh Legal Advisory Call Center, designed to streamline call handling, improve data accuracy, and reduce agent workload through live transcription, translation, and automated case summarization.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
